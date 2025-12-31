@@ -1,0 +1,39 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+
+    <!-- Logo / Brand -->
+    <a class="navbar-brand fw-bold" href="#">MyApp</a>
+
+    <!-- Toggle Button (Mobile) -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Links -->
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/home" routerLinkActive="active" >Home [total : ({{products$ | async}}) ] </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link"  routerLink="/products" routerLinkActive="active">Products</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link"  routerLink="/" routerLinkActive="active">About</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link"  routerLink="/" routerLinkActive="active" >Contact</a>
+        </li>
+
+        <!-- Button -->
+        <li class="nav-item ms-lg-3">
+          <a class="btn btn-outline-light"  routerLink="/" routerLinkActive="active">Login</a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</nav>

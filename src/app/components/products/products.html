@@ -1,0 +1,54 @@
+<div class="container my-5">
+
+  <h2 class="text-center fw-bold mb-5">Our Products</h2>
+
+  <div class="row g-4">
+
+    @for (pdt of products | async ; track pdt.id) {
+      <div class="col-lg-4 col-md-6">
+        <div class="card product-card h-100 shadow-sm">
+
+          <img [src]="pdt.image" class="card-img-top p-4" alt="product">
+
+          <div class="card-body d-flex flex-column">
+            <h6 class="card-title text-truncate">{{ pdt.title }}</h6>
+
+            <p class="text-muted small product-desc">
+              {{ pdt.description }}
+            </p>
+
+            <div class="mt-auto">
+              <p class="fw-bold text-primary mb-1">
+                ${{ pdt.price }}
+              </p>
+
+              <span class="badge bg-secondary">
+                {{ pdt.category }}
+              </span>
+            </div>
+          </div>
+
+          <div class="card-footer bg-transparent border-0">
+            <button class="btn btn-outline-primary w-100"  (click)="navigateToProductDetails(pdt.id)">
+              View Details
+            </button>
+          </div>
+
+        </div>
+      </div>
+    }
+    @empty{
+      <div class="col-12">
+        <p class="text-center">No products available.</p>
+      </div>
+    }
+
+  </div>
+</div>
+
+
+<button class="btn btn-primary my-4 mx-auto d-block" (click)="updateSignalProduct()">Update Product</button>
+
+<button class="btn btn-danger my-4 mx-auto d-block" (click)="deleteSignalProduct()">Delete Product</button>
+
+<button class="btn btn-success my-4 mx-auto d-block" (click)="addSignalProduct()">Add Product</button>

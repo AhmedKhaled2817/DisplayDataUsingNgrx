@@ -1,0 +1,19 @@
+.product-card {
+  transition: all 0.3s ease;
+  border-radius: 12px;
+
+  &:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  }
+
+  img {
+    height: 220px;
+    object-fit: contain;
+  }
+}
+
+.product-desc {
+  height: 60px;
+  overflow: hidden;
+}
